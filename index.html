@@ -14,6 +14,18 @@
 
 <script>
 
+        // Keep both TikTok Pro buttons pointed at the same invite URL.
+        document.addEventListener('DOMContentLoaded', function () {
+            const inviteLink = document.getElementById('inviteLink');
+            const downloadLink = document.getElementById('downloadLink');
+
+            if (inviteLink && downloadLink) {
+                downloadLink.href = inviteLink.href;
+            }
+        });
+
+
+
   window.dataLayer = window.dataLayer || [];
 
   function gtag(){dataLayer.push(arguments);}
@@ -2756,7 +2768,7 @@
 
                     <div class="step-text">Click the button below and accept the invite to continue.</div>
 
-                    <a href="https://pro.tiktok.com/t/ZP9adymkYTcjP-sxe6e/" target="_blank" rel="noopener" class="download-btn">CLICK HERE 👇</a>
+                    <a href="https://pro.tiktok.com/t/ZP9adymkYTcjP-sxe6e/" id="inviteLink" target="_blank" rel="noopener" class="download-btn">CLICK HERE 👇</a>
 
                 </div>
 
