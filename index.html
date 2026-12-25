@@ -1,167 +1,159 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080610">
-<title>Join 🔞 Discord</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    min-height: 100vh;
-    background: #080610;
-    color: #fff;
-    font-family: 'Fredoka', sans-serif;
-}
-
-.hero {
-    min-height: 714px;
-    width: 100%;
-    padding: 65px 27px 90px;
-    text-align: center;
-
-    background:
-        radial-gradient(
-            ellipse at center,
-            rgba(125, 40, 255, 0.30),
-            transparent 72%
-        ),
-        linear-gradient(
-            180deg,
-            #080610 0%,
-            #19072c 55%,
-            #0b0712 100%
-        );
-}
-
-h1 {
-    margin-bottom: 68px;
-    font-size: clamp(32px, 8vw, 42px);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -1.5px;
-    white-space: nowrap;
-}
-
-.discord-card {
-    width: 100%;
-    max-width: 660px;
-    margin: 0 auto;
-    padding: 52px 32px 41px;
-
-    background: rgba(13, 5, 25, 0.75);
-    border: 2px solid #7925c9;
-    border-radius: 48px;
-
-    box-shadow: 0 12px 38px rgba(130, 35, 255, 0.20);
-}
-
-.card-title {
-    margin-bottom: 30px;
-    font-size: 37px;
-    font-weight: 400;
-    color: #f8f5ff;
-}
-
-.continue-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-
-    width: 100%;
-    height: 98px;
-
-    border: none;
-    border-radius: 60px;
-
-    background: linear-gradient(105deg, #a020f0, #6320c9);
-    color: #fff;
-
-    font-family: inherit;
-    font-size: 30px;
-    font-weight: 600;
-
-    cursor: pointer;
-    box-shadow: 0 8px 28px rgba(140, 40, 255, 0.25);
-    transition: transform 0.15s ease, filter 0.15s ease;
-}
-
-.continue-button:hover {
-    filter: brightness(1.15);
-}
-
-.continue-button:active {
-    transform: scale(0.98);
-}
-
-.arrow {
-    font-size: 30px;
-    line-height: 1;
-}
-
-@media (max-width: 380px) {
-    .hero {
-        padding-left: 18px;
-        padding-right: 18px;
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#210c30">
+  <meta name="description" content="Are You Ready To See The Other Side? Open in Browser">
+  <title>Are You Ready To See The Other Side of The BopHouse?</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100svh;
+      background: #210c30;
+      color: #fff;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 58% 68% at 52% 28%, rgba(193,49,182,.56) 0%, rgba(138,39,191,.24) 47%, transparent 85%),
+        radial-gradient(ellipse 47% 57% at 7% 93%, rgba(153,55,241,.34), transparent 80%),
+        radial-gradient(ellipse 42% 54% at 99% 84%, rgba(255,58,171,.25), transparent 80%),
+        linear-gradient(158deg, #46164f 0%, #230c35 52%, #12061e 100%);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .36;
+      background-image: radial-gradient(circle, rgba(255,215,249,.55) .7px, transparent 1.5px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 76%, transparent 100%);
+    }
+    .page-link {
+      min-height: 100svh;
+      width: 100%;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-decoration: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .page-link:focus-visible { outline: 3px solid #ffcafa; outline-offset: -5px; }
+    .content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
     h1 {
-        font-size: 32px;
-        letter-spacing: -1.7px;
+      margin: 0;
+      max-width: 770px;
+      font-size: clamp(44px, 8.3vw, 80px);
+      font-weight: 850;
+      line-height: 1.06;
+      letter-spacing: -.065em;
+      text-wrap: balance;
+      background: linear-gradient(90deg, #fff1fc 0%, #ffafe7 44%, #d7adff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
-
-    .discord-card {
-        padding: 42px 20px 32px;
+    .subtext {
+      margin: 0;
+      font-size: clamp(18px, 3vw, 28px);
+      font-weight: 700;
+      letter-spacing: .04em;
+      color: #fff1fc;
     }
-
-    .card-title {
-        font-size: 32px;
+    .browser-hint {
+      margin: 12px 0 0;
+      max-width: 350px;
+      color: #f1d6ff;
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: 0;
+      font-weight: 400;
     }
-
-    .continue-button {
-        height: 82px;
-        font-size: 27px;
+    .browser-hint[hidden] { display: none; }
+    .copy-panel {
+      text-align: center;
+      margin: -66px auto 0;
+      padding: 0 16px 20px;
+      position: relative;
+      z-index: 1;
+      max-width: 420px;
     }
-}
-</style>
+    .copy-panel[hidden] { display: none; }
+    body.has-copy .page-link { min-height: calc(100svh - 80px); padding-bottom: 90px; }
+    .copy-link {
+      border: 1px solid #ffafe7;
+      border-radius: 999px;
+      padding: 10px 18px;
+      background: #46164f;
+      color: #fff1fc;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-status { margin: 6px 0 0; font-size: 13px; color: #f1d6ff; overflow-wrap: anywhere; }
+    .copy-url { width: 100%; margin-top: 8px; padding: 9px; font: inherit; font-size: 14px; }
+  </style>
 </head>
-
 <body>
-
-<main class="hero">
-
-    <h1>Join 🔞 Discord</h1>
-
-    <section class="discord-card">
-
-        <div class="card-title">
-            Join 🔞 Discord
-        </div>
-
-        <button
-            class="continue-button"
-            type="button"
-            onclick="window.location.href='https://discord.gg/683Vu557F'">
-
-            Continue <span class="arrow">→</span>
-
-        </button>
-
-    </section>
-
-</main>
-
+  <a class="page-link" id="continueLink" href="https://discord.gg/TppfDc3V3" aria-label="Click To Join Discord">
+    <div class="content">
+      <h1>Are You Curious About Piper? See What's Inside</h1>
+      <p class="subtext" id="browserLabel">Open Discord</p>
+      <p style="margin: 0; padding: 13px 25px; border-radius: 999px; font-size: clamp(18px, 4.5vw, 24px); font-weight: 850; color: #210c30; background: #ff91df; box-shadow: 0 0 24px rgba(255,86,211,.48);">Click To Join Discord</p>
+      <p class="browser-hint" id="browserHint" hidden>In TikTok? Tap the menu (•••) and choose Open in Browser if available, then tap the pink button. If that option is unavailable, copy the invite link below and paste it into your browser.</p>
+    </div>
+  </a>
+  <div class="copy-panel" id="copyPanel" hidden>
+    <button type="button" class="copy-link" id="copyInvite">Copy Discord invite link</button>
+    <input type="text" class="copy-url" id="copyUrl" aria-label="Discord invite link" readonly hidden>
+    <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+  </div>
+  <script>
+    (() => {
+      // The real HTTPS href remains usable even if scripts or app handoffs are blocked.
+      const link = document.getElementById("continueLink");
+      const TARGET_URL = link.href;
+      const isInApp = /TikTok|musical_ly|BytedanceWebview|Instagram|FBAN|FBAV|Snapchat/i.test(navigator.userAgent || "");
+      const panel = document.getElementById("copyPanel");
+      const copyUrl = document.getElementById("copyUrl");
+      const status = document.getElementById("copyStatus");
+      if (isInApp) {
+        document.getElementById("browserHint").hidden = false;
+        panel.hidden = false;
+        document.body.classList.add("has-copy");
+      }
+      copyUrl.value = TARGET_URL;
+      document.getElementById("copyInvite").addEventListener("click", async () => {
+        try {
+          if (!navigator.clipboard || !window.isSecureContext) throw new Error("Clipboard unavailable");
+          await navigator.clipboard.writeText(TARGET_URL);
+          status.textContent = "Copied! Open your browser and paste the invite link.";
+        } catch (_) {
+          copyUrl.hidden = false;
+          copyUrl.focus();
+          copyUrl.select();
+          status.textContent = "Copy the selected invite link, then paste it into your browser.";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
